@@ -12,17 +12,17 @@
   <img src="screenshots/popup-dark.png" width="260" alt="Dark mode">
 </p>
 
-## Why I built this
+## Why this project exists
 
-**A real need at home.** My nephews watch YouTube every day, and many of the videos they love are in a language they don't speak. Subtitles don't help: they're kids, they want to listen, not read.
+**A real need at home.** The author's nephews watch YouTube every day, and many of the videos they love are in a language they don't speak. Subtitles don't help: they're kids, they want to listen, not read.
 
-**What I had to work with:**
+**What the author had to work with:**
 
 - the subtitles YouTube already provides, including auto-translated ones
 - the free voices built into Chrome
 - one rule: it has to work in one click, for free, with no server
 
-**How I approached it, as a product manager.** In my AI projects, discovery starts from real-life inputs, not from the tool.
+**How the author approached it, as a product manager.** In the author's AI projects, discovery starts from real-life inputs, not from the tool.
 
 1. **Discovery:** the users are children, so there is no reading and no settings to learn.
 2. **Definition of done:**

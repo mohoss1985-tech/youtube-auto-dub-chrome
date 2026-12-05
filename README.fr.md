@@ -12,17 +12,17 @@
   <img src="screenshots/popup-dark.png" width="260" alt="Mode sombre">
 </p>
 
-## Pourquoi j'ai créé ce projet
+## Pourquoi ce projet existe
 
-**Un vrai besoin, à la maison.** Mes neveux regardent YouTube tous les jours, et beaucoup des vidéos qu'ils aiment sont dans une langue qu'ils ne parlent pas. Les sous-titres ne les aident pas : ce sont des enfants, ils veulent écouter, pas lire.
+**Un vrai besoin, à la maison.** Les neveux de l'auteur regardent YouTube tous les jours, et beaucoup des vidéos qu'ils aiment sont dans une langue qu'ils ne parlent pas. Les sous-titres ne les aident pas : ce sont des enfants, ils veulent écouter, pas lire.
 
-**Ce que j'avais :**
+**Ce que l'auteur avait :**
 
 - les sous-titres que YouTube fournit déjà, y compris ceux traduits automatiquement
 - les voix gratuites intégrées à Chrome
 - une règle : un clic, gratuit, sans serveur
 
-**Ma démarche, en product manager.** Dans mes projets IA, la découverte part de situations réelles, pas de l'outil.
+**La démarche de l'auteur, en product manager.** Dans ses projets IA, la découverte part de situations réelles, pas de l'outil.
 
 1. **Découverte :** les utilisateurs sont des enfants, donc pas de lecture et pas de réglages à apprendre.
 2. **Définition du « terminé » :**
