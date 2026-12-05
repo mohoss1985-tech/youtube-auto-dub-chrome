@@ -12,6 +12,28 @@
   <img src="screenshots/popup-dark.png" width="260" alt="Mode sombre">
 </p>
 
+## Pourquoi j'ai créé ce projet
+
+**Un vrai besoin, à la maison.** Mes neveux regardent YouTube tous les jours, et beaucoup des vidéos qu'ils aiment sont dans une langue qu'ils ne parlent pas. Les sous-titres ne les aident pas : ce sont des enfants, ils veulent écouter, pas lire.
+
+**Ce que j'avais :**
+
+- les sous-titres que YouTube fournit déjà, y compris ceux traduits automatiquement
+- les voix gratuites intégrées à Chrome
+- une règle : un clic, gratuit, sans serveur
+
+**Ma démarche, en product manager.** Dans mes projets IA, la découverte part de situations réelles, pas de l'outil.
+
+1. **Découverte :** les utilisateurs sont des enfants, donc pas de lecture et pas de réglages à apprendre.
+2. **Définition du « terminé » :**
+   - un clic pour doubler, avec des voix gratuites
+   - le son d'origine baissé
+   - une voix d'homme pour un homme, une voix de femme pour une femme
+3. **Construction avec l'IA :** une extension Chrome construite avec Claude Code, sans serveur ni compte.
+4. **Itérations :** la v1.1 a rendu la voix française meilleure et plus fluide, la v1.2 a ajouté de l'émotion dans la voix.
+
+**Le résultat :** les enfants choisissent n'importe quelle vidéo sous-titrée et l'écoutent dans leur langue.
+
 ## Nouveautés de la v1.2 · De l'émotion dans la voix
 
 - **Des hauts et des bas :** chaque phrase reçoit une émotion (enthousiaste, question, cri, calme…) d'après les sous-titres et l'ambiance de la scène, et la voix française la suit : intonation plus large, plus aiguë quand c'est excitant, questions qui montent, mots importants appuyés.

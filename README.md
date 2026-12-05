@@ -12,6 +12,28 @@
   <img src="screenshots/popup-dark.png" width="260" alt="Dark mode">
 </p>
 
+## Why I built this
+
+**A real need at home.** My nephews watch YouTube every day, and many of the videos they love are in a language they don't speak. Subtitles don't help: they're kids, they want to listen, not read.
+
+**What I had to work with:**
+
+- the subtitles YouTube already provides, including auto-translated ones
+- the free voices built into Chrome
+- one rule: it has to work in one click, for free, with no server
+
+**How I approached it, as a product manager.** In my AI projects, discovery starts from real-life inputs, not from the tool.
+
+1. **Discovery:** the users are children, so there is no reading and no settings to learn.
+2. **Definition of done:**
+   - one click to dub, with free voices
+   - the original sound turned down
+   - a man's voice for a man, a woman's voice for a woman
+3. **Build with AI:** a Chrome extension built with Claude Code, with no server and no account.
+4. **Iterate:** v1.1 made the French voice better and smoother, and v1.2 added emotion to the voice.
+
+**The result:** the kids pick any video with subtitles and hear it in their own language.
+
 ## New in v1.2 · Emotion in the voice
 
 - **Ups and downs:** each line gets an emotion (excited, question, shout, calm…) from the subtitles and from how lively the scene sounds, and the French voice follows it: wider intonation, higher when excited, questions that rise, stressed key words.
